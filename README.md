@@ -47,7 +47,7 @@ scientific-python/        # Block 2: NumPy, pandas, Data Visualization
 **NumPy**
 - [x] [ndarray & array creation](scientific-python/01_intro_ndarrays.ipynb)
 - [x] Indexing & slicing
-- [ ] Boolean masks & fancy indexing
+- [x] Boolean masks & fancy indexing
 - [ ] Reshaping arrays
 - [ ] Vectorized operations, ufuncs & `axis`
 - [ ] Broadcasting
