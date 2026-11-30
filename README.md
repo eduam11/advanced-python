@@ -45,10 +45,17 @@ scientific-python/        # Block 2: NumPy, pandas, Data Visualization
 
 ### Block 2 — Scientific Python 🚧
 **NumPy**
+<<<<<<< HEAD
 - [x] [ndarray & array creation](scientific-python/numpy/01_intro_ndarrays.ipynb)
 - [x] [Indexing & slicing](scientific-python/numpy/02_indexing_slicing.ipynb)
 - [x] [Boolean masks & fancy indexing](scientific-python/numpy/03_boolean_masks_fancy_indexing.ipynb)
 - [x] [Reshaping arrays](scientific-python/numpy/04_reshaping.ipynb)
+=======
+- [x] [ndarray & array creation](scientific-python/01_intro_ndarrays.ipynb)
+- [x] [Indexing & slicing](scientific-python/02_indexing_slicing.ipynb)
+- [x] [Boolean masks & fancy indexing](scientific-python/03_boolean_masks_fancy_indexing.ipynb)
+- [x] [Reshaping arrays](scientific-python/04_reshaping.ipynb)
+>>>>>>> 49baae8d0c8fd69b5383c57e80d39bbb8f8dce64
 - [ ] Vectorized operations, ufuncs & `axis`
 - [ ] Broadcasting
 - [ ] Random numbers
