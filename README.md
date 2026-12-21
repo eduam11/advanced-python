@@ -1,16 +1,17 @@
 # Advanced Python
+
 My personal notes (mainly Jupyter notebooks) for learning intermediate and advanced Python topics, scientific Python and good practices, also as a Biomedical Engineering student.
 
 I will try to update the repository periodically including all new topics I learn about.
 
-### Block 3 — Good practices (typing, testing, logging) ⏳
-
 ## Installation
+
 First, clone this repository using Git:
 
 ```bash
 git clone https://github.com/eduam11/advanced-python
 ```
+
 And install the required dependencies:
 
 ```bash
@@ -32,9 +33,11 @@ scientific-python/        # Block 2: NumPy, pandas, Data Visualization
 ```
 
 ## Progress
+
 (Subtle to change anytime)
 
 ### Block 1 — Intermediate Python topics ✅
+
 - [x] [Data structures](advanced-python/1-data-structures.ipynb)
 - [x] [Functions & decorators](advanced-python/2-functions.ipynb)
 - [x] [Virtual environments](advanced-python/3-virtual-environments.ipynb)
@@ -44,12 +47,13 @@ scientific-python/        # Block 2: NumPy, pandas, Data Visualization
 - [x] [Git & GitHub](advanced-python/7-git-github.ipynb)
 
 ### Block 2 — Scientific Python 🚧
+
 **NumPy**
 - [x] [ndarray & array creation](scientific-python/numpy/01_intro_ndarrays.ipynb)
 - [x] [Indexing & slicing](scientific-python/numpy/02_indexing_slicing.ipynb)
 - [x] [Boolean masks & fancy indexing](scientific-python/numpy/03_boolean_masks_fancy_indexing.ipynb)
 - [x] [Reshaping arrays](scientific-python/numpy/04_reshaping.ipynb)
-- [ ] Vectorized operations, ufuncs & `axis`
+- [x] [Vectorization](scientific-python/numpy/05_vectorization.ipynb)
 - [ ] Broadcasting
 - [ ] Random numbers
 - [ ] Descriptive statistics & NaN
@@ -60,3 +64,5 @@ scientific-python/        # Block 2: NumPy, pandas, Data Visualization
 
 
 **Visualization** — Coming next or maybe w/ NumPy
+
+### Block 3 — Good practices (typing, testing, logging) ⏳
