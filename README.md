@@ -54,7 +54,7 @@ scientific-python/        # Block 2: NumPy, pandas, Data Visualization
 - [x] [Boolean masks & fancy indexing](scientific-python/numpy/03_boolean_masks_fancy_indexing.ipynb)
 - [x] [Reshaping arrays](scientific-python/numpy/04_reshaping.ipynb)
 - [x] [Vectorization](scientific-python/numpy/05_vectorization.ipynb)
-- [ ] Broadcasting
+- [x] [Broadcasting](scientific-python/numpy/06_broadcasting.ipynb)
 - [ ] Random numbers
 - [ ] Descriptive statistics & NaN
 - [ ] Linear algebra
